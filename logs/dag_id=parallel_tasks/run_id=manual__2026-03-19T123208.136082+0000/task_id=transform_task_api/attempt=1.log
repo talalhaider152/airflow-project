@@ -1,0 +1,6 @@
+{"timestamp":"2026-03-19T12:32:13.258578Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 2479. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-03-19T12:32:13.374098Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-19T12:32:13.384885Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/Parallel_tasks.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-19T12:32:13.740589Z","level":"info","event":"Transforming Data for api","logger":"task.stdout"}
+{"timestamp":"2026-03-19T12:32:13.799358Z","level":"info","event":"Transforming API data: [1, 2, 3].....","logger":"task.stdout"}
+{"timestamp":"2026-03-19T12:32:13.854492Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
